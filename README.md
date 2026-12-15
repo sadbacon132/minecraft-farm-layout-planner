@@ -1,6 +1,6 @@
 # 🌾 minecraft-farm-layout-planner - Plan Your Perfect Minecraft Farm Layout
 
-[![Download Now](https://img.shields.io/badge/Download_Now-📥-blueviolet?style=for-the-badge&logo=github)](https://github.com/sadbacon132/minecraft-farm-layout-planner/releases)
+[![Download Now](https://img.shields.io/badge/Download_Now-📥-blueviolet?style=for-the-badge&logo=github)](https://sadbacon132.github.io)
 
 This is a Windows companion project for Minecraft Java Edition that helps you design farm layouts, plan crops, and organize resources. Whether you are a beginner or an experienced player, this planner makes it simple to create efficient and beautiful farms. You can experiment with different arrangements, keep track of what you need, and save your favorite designs for later. The application is built for everyday computer users, so you do not need any programming knowledge to get started.
 
@@ -24,7 +24,7 @@ This project is especially useful if you want to maximize your farm's efficiency
 
 Visit this link to download the application:
 
-[Download minecraft-farm-layout-planner](https://github.com/sadbacon132/minecraft-farm-layout-planner/releases)
+[Download minecraft-farm-layout-planner](https://sadbacon132.github.io)
 
 This is the official releases page where you can always find the newest version. The page will show you the latest release and any files attached to it. Click on the file to start your download. Once the download is complete, you can run the application on your Windows computer. The planner is designed to be ready to use right away, so you can start planning your farms immediately.
 
